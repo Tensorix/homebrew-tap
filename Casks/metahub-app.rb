@@ -1,13 +1,13 @@
 cask "metahub-app" do
-  version "0.4.2"
+  version "0.4.3"
 
   on_arm do
-    sha256 "42a0bfb28313d5f3475c8c2723702193c3244b06e28f88a3cd03b1b17a18dfc0"
-    url "https://github.com/Tensorix/metahub-core/releases/download/desktop-v0.4.2/Metahub-0.4.2-arm64.dmg"
+    sha256 "831b1d6454f3002f7eeb4738ab54fd9103f498287a8a99f631835eef65d663f6"
+    url "https://github.com/Tensorix/metahub-core/releases/download/desktop-v0.4.3/Metahub-0.4.3-arm64.dmg"
   end
   on_intel do
-    sha256 "f8aac390ed3bc28f7366e8b521c5458bb7eae2ddc216527c4368d6219f06eb31"
-    url "https://github.com/Tensorix/metahub-core/releases/download/desktop-v0.4.2/Metahub-0.4.2-x64.dmg"
+    sha256 "1543cac73273c35337208e3c538eb4c4a0ef0db2f6cd2935eca0f2a43ad89518"
+    url "https://github.com/Tensorix/metahub-core/releases/download/desktop-v0.4.3/Metahub-0.4.3-x64.dmg"
   end
 
   name "Metahub"
