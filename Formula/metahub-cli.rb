@@ -1,27 +1,27 @@
 class MetahubCli < Formula
   desc "Local-first typed knowledge base with CRDT sync for AI agents (CLI)"
   homepage "https://github.com/Tensorix/metahub-core"
-  version "0.6.4"
+  version "0.6.5"
 
   on_macos do
     on_arm do
-      url "https://github.com/Tensorix/metahub-core/releases/download/v0.6.4/metahub-darwin-arm64"
-      sha256 "c7a45a512f4e807f86903474070089783bd367a424679b63d98987516325f8f9"
+      url "https://github.com/Tensorix/metahub-core/releases/download/v0.6.5/metahub-darwin-arm64"
+      sha256 "1ab603f8c3c3d0e10fad010f1f0a828f067891c1039a8586e00618fd7fead66c"
     end
     on_intel do
-      url "https://github.com/Tensorix/metahub-core/releases/download/v0.6.4/metahub-darwin-x64"
-      sha256 "fd4e8d6ea4bdacb781f40cce87ec8379718981a89021c74a939e8cf2402f9cdf"
+      url "https://github.com/Tensorix/metahub-core/releases/download/v0.6.5/metahub-darwin-x64"
+      sha256 "24c502563360565107ed042495672adbfab7d86624b5529306b34b96c8fbca8d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Tensorix/metahub-core/releases/download/v0.6.4/metahub-linux-arm64"
-      sha256 "8f91d40f034edb3ff7d7d4286de465d3ce856a5055fec8bda745230bc5159673"
+      url "https://github.com/Tensorix/metahub-core/releases/download/v0.6.5/metahub-linux-arm64"
+      sha256 "0258ee59bd36953f4a52940db40bd5cf36667dac949bac5db84f20be53680131"
     end
     on_intel do
-      url "https://github.com/Tensorix/metahub-core/releases/download/v0.6.4/metahub-linux-x64"
-      sha256 "89abf326746363f706485ccbecea1b70c3e0526ffb0108c3d6235965172111af"
+      url "https://github.com/Tensorix/metahub-core/releases/download/v0.6.5/metahub-linux-x64"
+      sha256 "47748ffe2ae5a7ea58dd888bdbee11ac60c2edbff3725440b57deadcd5551374"
     end
   end
 
